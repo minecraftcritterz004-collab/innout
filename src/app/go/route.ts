@@ -1,5 +1,5 @@
 import { redirect } from 'next/navigation';
 
 export function GET() {
-  redirect('https://linkthem.net/?offer_id=4632&aff_id=64391');
+  redirect('https://giftclick.org/?offer_id=4901&aff_id=64391');
 }

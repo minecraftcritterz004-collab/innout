@@ -32,14 +32,14 @@ const HeroSection = () => {
         <h1 className="text-lg md:text-xl font-bold mb-1.5 px-2 relative [text-shadow:none]">
           <Star className="w-2.5 h-2.5 text-accent absolute -top-0.5 left-3 animate-pulse" />
           <span className="text-black">Unlock</span>{' '}
-          <span className="inline-flex items-center gap-1" style={{ color: '#000000', textShadow: 'none' }}>
-            Nordstrom Rewards
+          <span className="inline-flex items-center gap-1" style={{ color: '#dd2934', textShadow: 'none' }}>
+            PetSmart Rewards
           </span>
         </h1>
 
         <p className="text-xs md:text-sm text-black mb-2 font-medium px-2 relative [text-shadow:none]">
           Here's how to claim your{' '}
-          <span className="font-bold !w-[148px] !h-[17px]" style={{ color: '#000000', textShadow: 'none' }}>
+          <span className="font-bold !w-[148px] !h-[17px]" style={{ color: '#0068b2', textShadow: 'none' }}>
             $750 Gift Card
           </span>
         </p>

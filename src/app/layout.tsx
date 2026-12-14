@@ -6,8 +6,8 @@ import Script from "next/script";
 
 // --- Metadata Configuration ---
 export const metadata: Metadata = {
-  title: "Nordstrom Gift Card",
-  description: "Unlock NordstromRewards",
+  title: "PetSmart Gift Card",
+  description: "Unlock PetSmart Rewards",
 
   icons: {
     icon: "/favicon.png",
