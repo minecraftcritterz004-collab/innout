@@ -19,13 +19,13 @@ const steps = [
 },
 {
   icon: Snowflake,
-  text: "Receive your PetSmart gift card"
+  text: "Receive your In-N-Out Burger gift card"
 }];
 
 
 const StepsCard = () => {
   return (
-    <div className="relative backdrop-blur-sm rounded-lg mb-2 border shadow-2xl overflow-hidden" style={{ borderColor: '#dd2934' }}>
+    <div className="relative backdrop-blur-sm rounded-lg mb-2 border shadow-2xl overflow-hidden" style={{ borderColor: '#b60000' }}>
         <div
           className="absolute inset-0 bg-center bg-no-repeat bg-cover pointer-events-none opacity-10"
           style={{
@@ -37,11 +37,11 @@ const StepsCard = () => {
           const Icon = step.icon;
           return (
             <li key={index} className="flex items-start gap-1.5 text-[11px] md:text-xs">
-                    <span className="flex-shrink-0 w-4 h-4 rounded-full flex items-center justify-center font-bold text-[9px] mt-0.5 text-white" style={{ backgroundColor: '#073e9d', color: '#ffffff' }}>
+                    <span className="flex-shrink-0 w-4 h-4 rounded-full flex items-center justify-center font-bold text-[9px] mt-0.5 text-white" style={{ backgroundColor: '#b60000', color: '#ffffff' }}>
                       {index + 1}
                     </span>
               <div className="flex items-center gap-1 flex-1">
-                <span className="flex-shrink-0" style={{ color: '#dd2934' }}>
+                <span className="flex-shrink-0" style={{ color: '#b60000' }}>
                   <Icon className="w-2.5 h-2.5" />
                 </span>
                 <span className="text-black font-medium">{step.text}</span>
